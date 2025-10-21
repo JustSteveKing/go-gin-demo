@@ -1,18 +1,19 @@
-# Go Demo
+# Go Gin Demo
 
 [![CI](https://github.com/JustSteveKing/go-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/JustSteveKing/go-demo/actions/workflows/ci.yml)
 [![Go Report Card](https://goreportcard.com/badge/github.com/JustSteveKing/go-demo)](https://goreportcard.com/report/github.com/JustSteveKing/go-demo)
 [![codecov](https://codecov.io/gh/JustSteveKing/go-demo/branch/main/graph/badge.svg)](https://codecov.io/gh/JustSteveKing/go-demo)
 [![Release](https://img.shields.io/github/v/release/JustSteveKing/go-demo)](https://github.com/JustSteveKing/go-demo/releases)
 
-A simple HTTP server built with Go demonstrating graceful shutdown, middleware, and clean architecture.
+A simple HTTP server built with Go and the Gin framework, demonstrating graceful shutdown, middleware, and clean architecture.
 
 ## Features
 
 - ✨ Clean, organized code structure
+- 🚀 Powered by [Gin](https://github.com/gin-gonic/gin) for fast routing and middleware
 - 🔄 Graceful shutdown handling
-- 📝 Request logging middleware
-- 🛡️ Panic recovery middleware
+- 📝 Request logging middleware (Gin)
+- 🛡️ Panic recovery middleware (Gin)
 - 🏥 Health check endpoint
 - 📦 Version information endpoint
 
@@ -64,7 +65,7 @@ make clean             # Clean build artifacts
 make install-tools     # Install development tools
 ```
 
-## API Endpoints
+## API Endpoints (Gin)
 
 ### `GET /`
 Returns a simple greeting message.
@@ -142,10 +143,10 @@ This installs:
 
 ```
 .
-├── main.go        # Server setup and configuration
-├── handlers.go    # HTTP request handlers
-├── middleware.go  # HTTP middleware functions
-├── types.go       # Type definitions and build info
+├── main.go        # Gin server setup and configuration
+├── handlers.go    # Gin route handlers
+├── middleware.go  # Gin middleware functions
+├── types.go       # Build metadata
 └── go.mod         # Go module definition
 ```
 
